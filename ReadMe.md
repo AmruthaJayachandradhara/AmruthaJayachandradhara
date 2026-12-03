@@ -1,18 +1,132 @@
-# About Me:
-## Hi, I'm Amrutha Jayachandradhara<br><br> ** AI Engineer** <br>  ** - MS in Data Science**, George Washington University (2026) · B.E. in Computer Science<br> **- 3 years at Deloitte Consulting** driving data-led decisions for enterprise clients as a Data Analyst / Data Scientist<br>  **- Shipping production-grade LLM systems**: agentic workflows (LangChain/LangGraph), RAG pipelines, and custom fine-tuning<br>-  **Stack**: Python · SQL · PySpark · Databricks · dbt · MLflow · AWS · GCP
+<h1 align="center">Hi, I'm Amrutha Jayachandra Dhara 👋</h1>
 
+<p align="center">
+  <b>Applied AI Engineer</b> · Data Scientist · Builder of LLM &amp; data systems
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amrutha-jayachandra)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amruthajayachandra.dhara@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=AmruthaJayachandradhara&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=AmruthaJayachandradhara&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AmruthaJayachandradhara&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <a href="https://www.linkedin.com/in/amrutha-jayachandra/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@amruthajayachandra.dhara"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="mailto:amruthajayachandra.dhara@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
+## 🧭 About me
 
+I turn messy data and language models into systems people can actually use.
 
+- 🔬 **Applied AI Engineer** at George Washington University's **LAiSER lab**, fine-tuning transformer models to map text to skill taxonomies
+- 🎓 **MS in Data Science**, George Washington University (May 2026) · B.E. in Computer Science
+- 💼 ~3 years at **Deloitte Consulting** as a Data Analyst / Data Scientist before grad school
+- 🏗️ I like end-to-end work: data pipelines, retrieval, agents, evals, and shipping it
+
+## 🌱 Currently
+
+- 🤖 Building agentic and RAG systems with LangChain / LangGraph
+- 📜 Working on new **certifications** (list coming soon)
+- ✍️ Writing about what I build on [Medium](https://medium.com/@amruthajayachandra.dhara)
+
+## 🛠️ Tech stack
+
+**Languages & Data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+
+**AI / ML**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+
+**Cloud & Tools**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/AmruthaJayachandradhara/wanderwise">🧳 WanderWise</a></h3>
+      <p>Agentic AI travel planner. Pulls from official travel advisories, retrieves with Qdrant, and checks answers with an LLM-as-judge faithfulness eval.</p>
+      <p><code>Python</code> <code>LangGraph</code> <code>RAG</code> <code>Qdrant</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔜 Project #2</h3>
+      <p>Coming soon.</p>
+      <p><code>tbd</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔜 Project #3</h3>
+      <p>Coming soon.</p>
+      <p><code>tbd</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔜 Project #4</h3>
+      <p>Coming soon.</p>
+      <p><code>tbd</code></p>
+    </td>
+  </tr>
+</table>
+
+## 🏛️ System design daily
+
+One problem a day: requirements, back-of-envelope math, a diagram, and the trade-offs I'd defend in an interview. Every write-up lives in [**System-Design**](https://github.com/AmruthaJayachandradhara/System-Design).
+
+<!-- SD-STATS:START -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Solved-0%20%2F%2030-2EA043?style=for-the-badge&labelColor=0d1117" alt="Solved"/>
+  <img src="https://img.shields.io/badge/Current%20streak-0%20days-F78166?style=for-the-badge&labelColor=0d1117" alt="Current streak"/>
+  <img src="https://img.shields.io/badge/Longest%20streak-0%20days-58A6FF?style=for-the-badge&labelColor=0d1117" alt="Longest streak"/>
+  <img src="https://img.shields.io/badge/Last%20practiced-%E2%80%94-8B949E?style=for-the-badge&labelColor=0d1117" alt="Last practiced"/>
+</p>
+
+```text
+Progress    ░░░░░░░░░░░░░░░░░░░░    0%   (0 / 30)
+
+Fundamentals        ░░░░░░░░░░   0 / 8   scaling, caching, CAP, sharding, queues
+Building blocks     ░░░░░░░░░░   0 / 6   load balancer, rate limiter, KV store
+Classic designs     ░░░░░░░░░░   0 / 10  URL shortener, news feed, chat, video
+AI / data systems   ░░░░░░░░░░   0 / 6   RAG at scale, feature store, data pipeline
+```
+<!-- SD-STATS:END -->
+
+<sub>Auto-updated daily from my System-Design repo. Bars: ░ = to do, █ = done.</sub>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmruthaJayachandradhara&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmruthaJayachandradhara&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AmruthaJayachandradhara&theme=dark&hide_border=true" alt="GitHub streak"/>
+</p>
+
+## 🧩 Problem solving (NeetCode / LeetCode)
+
+<p align="center">
+  <a href="https://leetcode.com/u/AmruthaJayachandra">
+    <img src="https://leetcard.jacoblin.cool/AmruthaJayachandra?theme=dark&border=0&ext=heatmap&width=830" alt="LeetCode stats"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Open to chatting about applied AI, data engineering, and anything in between. Say hi! 👋</i>
+</p>
