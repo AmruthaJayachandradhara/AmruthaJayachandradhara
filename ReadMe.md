@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Amrutha Jayachandra Dhara 👋</h1>
+<h1 align="center">Hi, I'm Amrutha Jayachandradhara 👋</h1>
 
 <p align="center">
   <b>Applied AI Engineer</b> · Data Scientist · Builder of LLM &amp; data systems
