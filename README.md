@@ -89,16 +89,16 @@ One problem a day: requirements, back-of-envelope math, a diagram, and the trade
 
 <!-- SD-STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Solved-1%20%2F%2030-2EA043?style=for-the-badge&labelColor=0d1117" alt="Solved"/>
-  <img src="https://img.shields.io/badge/Current%20streak-0%20days-F78166?style=for-the-badge&labelColor=0d1117" alt="Current streak"/>
+  <img src="https://img.shields.io/badge/Solved-2%20%2F%2030-2EA043?style=for-the-badge&labelColor=0d1117" alt="Solved"/>
+  <img src="https://img.shields.io/badge/Current%20streak-1%20days-F78166?style=for-the-badge&labelColor=0d1117" alt="Current streak"/>
   <img src="https://img.shields.io/badge/Longest%20streak-1%20days-58A6FF?style=for-the-badge&labelColor=0d1117" alt="Longest streak"/>
-  <img src="https://img.shields.io/badge/Last%20practiced-Dec%2003%2C%202026-8B949E?style=for-the-badge&labelColor=0d1117" alt="Last practiced"/>
+  <img src="https://img.shields.io/badge/Last%20practiced-Dec%2007%2C%202026-8B949E?style=for-the-badge&labelColor=0d1117" alt="Last practiced"/>
 </p>
 
 ```text
-Progress    █░░░░░░░░░░░░░░░░░░░    3%   (1 / 30)
+Progress    █░░░░░░░░░░░░░░░░░░░    7%   (2 / 30)
 
-Fundamentals        █░░░░░░░░░   1 / 8   scaling, caching, CAP, sharding, queues
+Fundamentals        ██░░░░░░░░   2 / 8   scaling, caching, CAP, sharding, queues
 Building blocks     ░░░░░░░░░░   0 / 6   load balancer, rate limiter, KV store
 Classic designs     ░░░░░░░░░░   0 / 10  URL shortener, news feed, chat, video
 AI / data systems   ░░░░░░░░░░   0 / 6   RAG at scale, feature store, data pipeline
